@@ -1,3 +1,5 @@
+## v0.2.0 - 2026-11-30
+- Regular update: configuration examples verified against the current version.
 - 2026-11-23: docs: clarified the quick start after user feedback
 # Changelog
 
