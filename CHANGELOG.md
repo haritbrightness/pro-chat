@@ -1,3 +1,4 @@
+- 2026-12-21: routine check: README examples verified against the current release
 - 2026-12-14: verified the default configuration works with the current version
 - 2026-12-07: docs pass: installation commands re-tested
 ## v0.2.0 - 2026-11-30
